@@ -1,0 +1,69 @@
+.tasks-page { max-width: 1000px; }
+
+.tasks-filters {
+  display: flex; flex-direction: column; gap: 10px;
+  background: var(--bg2); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 14px 16px;
+  margin-bottom: 20px;
+}
+
+.filter-group { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; }
+.filter-label { font-size: 11px; color: var(--text3); text-transform: uppercase; letter-spacing: 0.05em; width: 50px; flex-shrink: 0; }
+
+.filter-btn {
+  padding: 5px 12px; border-radius: 6px;
+  background: var(--bg3); border: 1px solid var(--border);
+  color: var(--text2); font-size: 12px; font-weight: 500;
+  transition: all 0.15s;
+}
+.filter-btn:hover { color: var(--text); border-color: var(--border2); }
+.filter-btn.active { background: var(--accent-glow); color: var(--accent2); border-color: var(--accent); }
+
+.tasks-list { display: flex; flex-direction: column; gap: 10px; }
+
+.task-card {
+  background: var(--bg2); border: 1px solid var(--border);
+  border-radius: var(--radius);
+  display: flex; align-items: stretch;
+  overflow: hidden;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.task-card:hover { border-color: var(--border2); transform: translateY(-2px); box-shadow: var(--shadow); }
+
+.task-card-priority-bar {
+  width: 4px; flex-shrink: 0;
+}
+.priority-low { background: var(--text3); }
+.priority-medium { background: var(--blue); }
+.priority-high { background: var(--yellow); }
+.priority-urgent { background: var(--red); }
+
+.task-card-body { flex: 1; padding: 14px 16px; min-width: 0; }
+.task-card-main { margin-bottom: 10px; }
+.task-card-title { font-size: 14px; font-weight: 600; margin-bottom: 4px; }
+.task-card-desc {
+  font-size: 13px; color: var(--text2);
+  display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden;
+}
+
+.task-card-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.task-card-project {
+  font-size: 11px; font-weight: 600;
+  padding: 3px 10px; border-radius: 99px;
+  text-transform: uppercase; letter-spacing: 0.03em;
+}
+.task-card-assignee, .task-card-due { font-size: 12px; color: var(--text2); }
+
+.task-card-actions {
+  display: flex; align-items: center; gap: 8px;
+  padding: 14px 16px;
+  border-left: 1px solid var(--border);
+}
+
+.status-select {
+  background: var(--bg3); border: 1px solid var(--border);
+  color: var(--text); border-radius: 8px; padding: 7px 10px;
+  font-size: 12px; cursor: pointer;
+}
+.status-select:focus { border-color: var(--accent); }
